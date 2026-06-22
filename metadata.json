@@ -1,0 +1,6 @@
+{
+  "name": "Sonder",
+  "description": "An intriguing, curious blogging showcase where thinkers publish vivid inner perspectives in an oyster-black and paper-cream space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
